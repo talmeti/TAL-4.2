@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # =========================================================
-# TAL 4.2 — Theory-Adaptive Learning
+# TAL 4.2 â€” Theory-Adaptive Learning
 # (Compositional Symbolic Regression
 #  with Adaptive Grammar Selection)
 #
@@ -12,6 +12,11 @@
 #
 # Selezione adattiva: prova grammatica base (8 op) e
 # grammatica estesa (13 op), tiene il risultato migliore.
+# ---------------IMPORTANTE-------------------------------
+# Questo studio sulla regressione simbolica svolto da 
+# Fenech-Castellarano-1962 e Casoni-Cavola-1958
+# e stato accompagnato dalla seguente litania:
+# Talmetiiii, Talmetiiii, Taelmeti che al masa al ninat ...
 # =========================================================
 import numpy as np
 import sympy as sp
@@ -544,7 +549,7 @@ if __name__ == "__main__":
     sys.stdout = Tee(sys.__stdout__, log_file)
 
     print("\n" + "#"*60)
-    print("# TAL 4.2 — VERSIONE IBRIDA (grammatica adattiva)")
+    print("# TAL 4.2 â€” VERSIONE IBRIDA (grammatica adattiva)")
     print("#"*60)
     print("Per ogni funzione, TAL prova DUE grammatiche:")
     print("  1. Grammatica base (8 operatori)")
