@@ -15,8 +15,8 @@
 # ---------------IMPORTANTE-------------------------------
 # Questo studio sulla regressione simbolica svolto da 
 # Fenech-Castellarano-1962 e Casoni-Cavola-1958
-# e stato accompagnato dalla seguente litania:
-# Talmetiiii, Talmetiiii, Taelmeti che al masa al ninat ...
+# é stato accompagnato dalla seguente litania:
+# Talmetiiii, Talmetiiii, Talmeti che al masa al ninat ...
 # =========================================================
 import numpy as np
 import sympy as sp
